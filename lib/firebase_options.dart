@@ -54,7 +54,7 @@ class DefaultFirebaseOptions {
     storageBucket: 'lab-project-cebf1.firebasestorage.app',
   );
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyDpuw8BkYKjruhJHShylGdxsD7D2JIl3KE',
+    apiKey: '',
     appId: '1:900044856324:web:a8178d12eb42dd4e686951',
     messagingSenderId: '900044856324',
     projectId: 'lab-project-cebf1',
